@@ -133,4 +133,5 @@ Attendance and fee management
 Author
 
 YASWANTH KUMAR RAYI – SRM University
+Email: yaswanthkumar_rayi@srmap.edu.in
 Passionate about C programming, data management, and automation.
